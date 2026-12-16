@@ -1,0 +1,38 @@
+{
+    "version":  "0.2.0",
+    "publishedAt":  "2026-12-16",
+    "notes":  "首个更新补丁：验证完整更新链路；引入累计更新包机制，任意版本可直接升级到最新",
+    "package":  {
+                    "size":  219581,
+                    "sha256":  "3cbf2c47eeb8c094d6dea9892a364b087da9fce085d0c2b30e5809461e3080f9"
+                },
+    "files":  [
+                  {
+                      "path":  "MoonWallpaperEngine.deps.json",
+                      "size":  37496,
+                      "sha256":  "43a0be7e32084a0856b992fe5ae29112fed61a7e28739fa129801d0feb2417a8"
+                  },
+                  {
+                      "path":  "MoonWallpaperEngine.dll",
+                      "size":  261120,
+                      "sha256":  "49750ffb9a0400e2eb3869ba1437bafdefda65768a8d5e88e269ef616cd2a4cf"
+                  },
+                  {
+                      "path":  "MoonWallpaperEngine.exe",
+                      "size":  151552,
+                      "sha256":  "68d2ec660d9ee53c7778ee33dec0b6164dea0be8421ed37167d2d58afa1bd88f"
+                  },
+                  {
+                      "path":  "MoonWallpaperEngine.pdb",
+                      "size":  85348,
+                      "sha256":  "945e8ee2505647fa41141e77e408ee462cdc6ed567a14708f48d3b0f9178088a"
+                  }
+              ],
+    "removed":  [
+
+                ],
+    "sources":  {
+                    "github":  "https://raw.githubusercontent.com/xiaoyang6a/WallpaperAssets/master/HostUpdates/host-update-0.2.0.zip",
+                    "gitee":  "https://gitee.com/sea_ofstars/WallpaperAssets/raw/master/HostUpdates/host-update-0.2.0.zip"
+                }
+}

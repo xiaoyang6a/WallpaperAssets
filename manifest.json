@@ -4,9 +4,9 @@
     {
       "id": "sticky-notes",
       "name": "便签",
-      "version": "1.0.0",
-      "size": 15785,
-      "sha256": "4db5bd4d81881fca4d97dc5975a7ac7f0d63cacb79f94cd39c870f0e48700f15",
+      "version": "2.5.0",
+      "size": 848376,
+      "sha256": "4a4af7d687eee7932d0e0a6d7a72274cbc40caab72c2a33d7f0b24a5d33b6d0a",
       "sources": {
         "github": "https://raw.githubusercontent.com/xiaoyang6a/WallpaperAssets/master/Wallpapers/sticky-notes.zip",
         "gitee": "https://gitee.com/sea_ofstars/WallpaperAssets/raw/master/Wallpapers/sticky-notes.zip"

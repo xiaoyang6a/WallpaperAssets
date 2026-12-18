@@ -22,6 +22,17 @@
         "github": "https://raw.githubusercontent.com/xiaoyang6a/WallpaperAssets/master/Wallpapers/lotus-pond.zip",
         "gitee": "https://gitee.com/sea_ofstars/WallpaperAssets/raw/master/Wallpapers/lotus-pond.zip"
       }
+    },
+    {
+      "id": "sunmoon-cycle",
+      "name": "日月轮转",
+      "version": "1.0.0",
+      "size": 1210339,
+      "sha256": "5574cba39aab505756641dfc4a09967e75838abb6941308c782c45e6b09abbc7",
+      "sources": {
+        "github": "https://raw.githubusercontent.com/xiaoyang6a/WallpaperAssets/master/Wallpapers/sunmoon-cycle.zip",
+        "gitee": "https://gitee.com/sea_ofstars/WallpaperAssets/raw/master/Wallpapers/sunmoon-cycle.zip"
+      }
     }
   ]
 }
